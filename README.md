@@ -25,4 +25,4 @@ Upload any PDF and ask questions about it — answers are grounded in the actual
 ![demo](demo.gif)
 
 ## Live Demo
-[Add your deployed Streamlit link here — we'll get this in the next step]
+https://alokekumar-21-doc-qa-bot-app-ew9j92.streamlit.app/
